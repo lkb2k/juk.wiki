@@ -11,4 +11,5 @@
 
 ## Random Tweaks
 * Hide the cursor when the image is showing
+  * ```apt-get install x11-xserver-utils unclutter```
   * ```@unclutter -idle 0.1 -root # /etc/xdg/lxsession/LXDE/autostart ```
