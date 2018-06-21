@@ -6,6 +6,9 @@
   * ```npm install --production```
 * Set up Systemd Script
   * https://nodesource.com/blog/running-your-node-js-app-with-systemd-part-1/
-
 * Assorted Links
   * https://github.com/hoveeman/music-cards
+
+## Random Tweaks
+* Hide the cursor when the image is showing
+  * ```@unclutter -idle 0.1 -root # /etc/xdg/lxsession/LXDE/autostart ```
